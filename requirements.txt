@@ -1,0 +1,12 @@
+Flask==3.1.0
+opencv-python==4.10.0.84
+numpy==1.26.4
+Pillow==10.4.0
+requests==2.32.3
+tqdm==4.67.1
+imageio==2.36.1
+imageio-ffmpeg==0.5.1
+moviepy==1.0.3
+proglog==0.1.10
+face-recognition==1.3.0
+face-recognition-models==0.3.0
